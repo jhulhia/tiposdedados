@@ -41,3 +41,60 @@ let b = 5;
 console.log(a + b); // 15
 console.log(a > b && b > 0); // true 
 
+// 19 - Mundança de Tipo (Coerção)
+console.log('5' + 5); // '55' - concatenação, número convertido
+console.log('5' - 5); // 0 - subtração, string convertida
+console.log('5' * 5); // 25 - multiplicação, string convertida
+console.log('10' / 2); // 5 - divisão, string convertida
+
+
+
+
+let pessoa ={nome: "Ana", idade: 25};
+
+let cores = ["vermelho", "azul"];
+
+console.log(cores[0])
+ 
+let idade = 18;
+if (idade >= 18) {
+    console.log("Maior de idade");
+} else {
+    console.log("Menor de idade");
+}
+
+let nota = 7;
+if (nota >= 9) {
+    console.log("Excelente");
+} else if (nota >= 6) {
+    console.log("Aprovado");
+} else {
+    console.log("Reprovado");       
+}
+let diaSemana = parseInt(prompt("Digite um número de 1 a 7 para o dia da semana:"));
+switch (diaSemana) {
+    case 1:
+        console.log("Domingo");
+        break;
+    case 2:
+        console.log("Segunda-feira");
+        break;
+    case 3:
+        console.log("Terça-feira");
+        break;
+    case 4:
+        console.log("Quarta-feira");
+        break;
+    case 5:
+        console.log("Quinta-feira");
+        break;
+    case 6:
+        console.log("Sexta-feira");
+        break;
+    case 7:
+        console.log("Sábado");
+        break;
+    default:
+        console.log("Número inválido! Digite um número de 1 a 7.");
+        break
+}   
